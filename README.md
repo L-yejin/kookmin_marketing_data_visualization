@@ -1,5 +1,9 @@
 # 핀테크 대시보드
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kookmin-marketing-data-visualization.streamlit.app)
+
+🔗 **라이브 데모: https://kookmin-marketing-data-visualization.streamlit.app**
+
 2025년 핀테크 광고 데이터(109,500건)를 분석한 마케팅 의사결정용 Streamlit 대시보드입니다.
 "측정 → 진단 → 결정" 프레임으로 구성했으며, 데이터에서 도출한 **핵심 인사이트 10선**(중요도 순)을 담았습니다.
 
